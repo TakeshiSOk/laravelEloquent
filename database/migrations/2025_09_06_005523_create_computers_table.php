@@ -12,7 +12,7 @@ return new class extends Migration
         Schema::create('computers', function (Blueprint $table) {
             $table->id();
             $table->string('brand');
-            $table->string('serial')->unique();
+            $table->string('serial')->nullable();
             $table->unsignedBigInteger('apprentice_id')->nullable();
             $table->foreign('apprentice_id')->references('id')->on('apprentices')->onDelete('cascade');
             $table->timestamps();

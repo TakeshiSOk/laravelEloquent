@@ -17,7 +17,6 @@ return new class extends Migration
             // Relaciones con llaves foráneas
             $table->foreign('course_id')->references('id')->on('courses')->onDelete('cascade');
             $table->foreign('teacher_id')->references('id')->on('teachers')->onDelete('cascade');
-            $table->timestamps();
         });
     }
 
